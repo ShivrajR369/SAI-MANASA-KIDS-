@@ -1,0 +1,553 @@
+{
+  "brand": {
+    "name": "SAI MANASA KIDS",
+    "tagline": "Where tradition meets contemporary elegance",
+    "description": "Curated collections for every occasion — from timeless ethnic wear to modern contemporary styles for Kids, Ladies & Gents.",
+    "whatsappNumber": "+918333019526",
+    "socialLinks": {
+      "instagram": "https://instagram.com/saimanasa",
+      "facebook": "https://facebook.com/saimanasa"
+    }
+  },
+  "categories": [
+    {
+      "slug": "kids",
+      "name": "Kids",
+      "description": "Playful elegance for little ones — festive wear, casual sets, and everything in between.",
+      "heroImage": "/images/categories/kids-hero.png",
+      "tileImage": "/images/categories/kids-tile.png",
+      "subcollections": ["Ethnic", "Western", "Party Wear", "Casual"]
+    },
+    {
+      "slug": "ladies",
+      "name": "Ladies",
+      "description": "From boardroom to banquet — refined silhouettes for the modern woman.",
+      "heroImage": "/images/categories/ladies-hero.png",
+      "tileImage": "/images/categories/ladies-tile.png",
+      "subcollections": ["Ethnic", "Western", "Formal", "Casual"]
+    },
+    {
+      "slug": "gents",
+      "name": "Gents",
+      "description": "Understated sophistication — tailored essentials and statement pieces for men.",
+      "heroImage": "/images/categories/gents-hero.png",
+      "tileImage": "/images/categories/gents-tile.png",
+      "subcollections": ["Ethnic", "Western", "Formal", "Casual"]
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_001",
+      "slug": "rosette-frock-teal",
+      "name": "Rosette Frock — Teal Dream",
+      "category": "kids",
+      "subcollection": "Party Wear",
+      "fabric": "Soft net with satin lining",
+      "description": "A gorgeous teal rosette frock with delicate floral embellishments. Perfect for birthday parties and festive celebrations. The layered tulle skirt adds a magical princess touch.",
+      "sizes": ["2-3Y", "3-4Y", "4-5Y", "5-6Y", "6-7Y"],
+      "colors": [
+        { "name": "Teal", "hex": "#008080" },
+        { "name": "Blush Pink", "hex": "#D4919A" }
+      ],
+      "images": [
+        "/images/products/rosette-frock-teal.jpg",
+        "/images/products/rosette-frock-white-red.jpg",
+        "/images/products/rosette-frock-pink-maroon.jpg"
+      ],
+      "featured": true,
+      "new": true,
+      "tags": ["party", "festive", "frock"]
+    },
+    {
+      "id": "prod_002",
+      "slug": "butterfly-frock-blue",
+      "name": "Butterfly Frock — Ocean Blue",
+      "category": "kids",
+      "subcollection": "Party Wear",
+      "fabric": "Premium georgette with butterfly appliqué",
+      "description": "An enchanting blue frock adorned with delicate butterfly motifs. The flowing silhouette and soft fabric make it comfortable for all-day wear at weddings and celebrations.",
+      "sizes": ["2-3Y", "3-4Y", "4-5Y", "5-6Y", "6-7Y"],
+      "colors": [
+        { "name": "Ocean Blue", "hex": "#0077B6" },
+        { "name": "Wine", "hex": "#722F37" },
+        { "name": "Deep Teal", "hex": "#005C5C" }
+      ],
+      "images": [
+        "/images/products/butterfly-frock-blue.jpg",
+        "/images/products/butterfly-frock-wine.jpg",
+        "/images/products/butterfly-frock-teal-deep.jpg"
+      ],
+      "featured": true,
+      "new": true,
+      "tags": ["party", "celebration", "butterfly"]
+    },
+    {
+      "id": "prod_003",
+      "slug": "floral-frock-peach",
+      "name": "Floral Frock — Peach Blossom",
+      "category": "kids",
+      "subcollection": "Ethnic",
+      "fabric": "Soft cotton blend with floral print",
+      "description": "A charming peach frock with beautiful floral patterns. Combines traditional elegance with youthful charm, ideal for festive gatherings and family celebrations.",
+      "sizes": ["2-3Y", "3-4Y", "4-5Y", "5-6Y", "6-7Y", "7-8Y"],
+      "colors": [
+        { "name": "Peach", "hex": "#FFCBA4" },
+        { "name": "Pink", "hex": "#FFB6C1" }
+      ],
+      "images": [
+        "/images/products/floral-frock-peach.jpg",
+        "/images/products/floral-pleated-frock-pink.jpg",
+        "/images/products/flower-frock-olive.jpg"
+      ],
+      "featured": true,
+      "new": true,
+      "tags": ["ethnic", "floral", "festive"]
+    },
+    {
+      "id": "prod_004",
+      "slug": "petal-frock-pink",
+      "name": "Petal Frock — Candy Pink",
+      "category": "kids",
+      "subcollection": "Party Wear",
+      "fabric": "Layered tulle with petal detailing",
+      "description": "A stunning candy pink frock with intricate petal-style layering. Each layer is carefully crafted to create a blooming flower effect that little girls absolutely adore.",
+      "sizes": ["3-4Y", "4-5Y", "5-6Y", "6-7Y", "7-8Y"],
+      "colors": [
+        { "name": "Candy Pink", "hex": "#E4717A" },
+        { "name": "Lavender", "hex": "#B57EDC" }
+      ],
+      "images": [
+        "/images/products/petal-frock-pink.jpg",
+        "/images/products/pleated-frock-lavender.jpg",
+        "/images/products/pleated-frock-pink.jpg"
+      ],
+      "featured": true,
+      "new": false,
+      "tags": ["party", "petal", "princess"]
+    },
+    {
+      "id": "prod_005",
+      "slug": "rose-bow-frock-pink",
+      "name": "Rose Bow Frock — Blush",
+      "category": "kids",
+      "subcollection": "Ethnic",
+      "fabric": "Satin with rosette embellishments",
+      "description": "An elegant blush pink frock featuring hand-crafted rose detailing and a signature bow accent. The perfect dress for special occasions and photo shoots.",
+      "sizes": ["2-3Y", "3-4Y", "4-5Y", "5-6Y"],
+      "colors": [
+        { "name": "Blush Pink", "hex": "#DE5D83" },
+        { "name": "Purple", "hex": "#800080" },
+        { "name": "White", "hex": "#FFFAF0" }
+      ],
+      "images": [
+        "/images/products/rose-bow-frock-pink.jpg",
+        "/images/products/rose-frock-purple.jpg",
+        "/images/products/rose-dress-white.jpg"
+      ],
+      "featured": false,
+      "new": true,
+      "tags": ["ethnic", "rose", "elegant"]
+    },
+    {
+      "id": "prod_006",
+      "slug": "rosebud-frock-shimmer",
+      "name": "Rosebud Shimmer Frock",
+      "category": "kids",
+      "subcollection": "Party Wear",
+      "fabric": "Shimmer net with rosebud accents",
+      "description": "A sparkling shimmer frock adorned with delicate rosebud details. The subtle sparkle catches the light beautifully, making your little one the star of every celebration.",
+      "sizes": ["2-3Y", "3-4Y", "4-5Y", "5-6Y", "6-7Y"],
+      "colors": [
+        { "name": "Pink Shimmer", "hex": "#E8A0BF" },
+        { "name": "Gold", "hex": "#DAA520" }
+      ],
+      "images": [
+        "/images/products/rosebud-frock-pink-shimmer.jpg",
+        "/images/products/bow-frock-magenta.jpg",
+        "/images/products/sequin-bow-frock-gold.jpg"
+      ],
+      "featured": false,
+      "new": true,
+      "tags": ["party", "shimmer", "celebration"]
+    },
+    {
+      "id": "prod_007",
+      "slug": "saree-lacha-green",
+      "name": "Saree Lacha — Emerald",
+      "category": "kids",
+      "subcollection": "Ethnic",
+      "fabric": "Soft silk blend with zari border",
+      "description": "A beautiful pre-stitched saree lacha for little ones, crafted in rich emerald green with gold zari border. Gives the traditional saree look with the comfort of easy wear.",
+      "sizes": ["3-4Y", "4-5Y", "5-6Y", "6-7Y", "7-8Y"],
+      "colors": [
+        { "name": "Emerald Green", "hex": "#2E8B57" },
+        { "name": "Orange", "hex": "#FF8C00" }
+      ],
+      "images": [
+        "/images/products/saree-lacha-green.jpg",
+        "/images/products/saree-lacha-orange.jpg"
+      ],
+      "featured": true,
+      "new": false,
+      "tags": ["ethnic", "saree", "traditional"]
+    },
+    {
+      "id": "prod_008",
+      "slug": "jumpsuit-pink-jacket",
+      "name": "Jumpsuit Set — Pink Bloom",
+      "category": "kids",
+      "subcollection": "Western",
+      "fabric": "Cotton blend with soft jacket overlay",
+      "description": "A trendy jumpsuit set paired with a coordinating jacket. The modern silhouette is comfortable for playdates while keeping your little one stylishly dressed.",
+      "sizes": ["2-3Y", "3-4Y", "4-5Y", "5-6Y"],
+      "colors": [
+        { "name": "Pink", "hex": "#FFB6C1" },
+        { "name": "Brown", "hex": "#8B4513" }
+      ],
+      "images": [
+        "/images/products/jumpsuit-pink-jacket.jpg",
+        "/images/products/jumpsuit-brown-jacket.jpg"
+      ],
+      "featured": false,
+      "new": false,
+      "tags": ["western", "casual", "jumpsuit"]
+    },
+    {
+      "id": "prod_009",
+      "slug": "boys-bomber-jacket-set",
+      "name": "Bomber Jacket Set — Classic",
+      "category": "kids",
+      "subcollection": "Western",
+      "fabric": "Premium cotton with soft fleece lining",
+      "description": "A stylish bomber jacket paired with matching trousers. The classic silhouette with modern detailing makes it perfect for casual outings and school events.",
+      "sizes": ["2-3Y", "3-4Y", "4-5Y", "5-6Y", "6-7Y"],
+      "colors": [
+        { "name": "Navy", "hex": "#1B2A4A" },
+        { "name": "Olive", "hex": "#6B8E23" }
+      ],
+      "images": [
+        "/images/products/boys-bomber-jacket-set.jpg",
+        "/images/products/boys-stripe-jacket-set.jpg",
+        "/images/products/boys-checker-jacket-set.jpg"
+      ],
+      "featured": true,
+      "new": true,
+      "tags": ["boys", "jacket", "western"]
+    },
+    {
+      "id": "prod_010",
+      "slug": "boys-denim-jacket-set",
+      "name": "Denim Jacket Set — Urban Cool",
+      "category": "kids",
+      "subcollection": "Casual",
+      "fabric": "Soft stretch denim with cotton tee",
+      "description": "A cool denim jacket set that brings urban style to young fashionistas. The stretch denim ensures comfort while the structured cut keeps things sharp.",
+      "sizes": ["2-3Y", "3-4Y", "4-5Y", "5-6Y", "6-7Y", "7-8Y"],
+      "colors": [
+        { "name": "Classic Blue", "hex": "#4A6FA5" },
+        { "name": "Light Wash", "hex": "#A4C4E0" }
+      ],
+      "images": [
+        "/images/products/boys-denim-jacket-set.jpg",
+        "/images/products/boys-cargo-jacket-set.jpg",
+        "/images/products/boys-tshirt-set.jpg"
+      ],
+      "featured": false,
+      "new": true,
+      "tags": ["boys", "denim", "casual"]
+    },
+    {
+      "id": "prod_011",
+      "slug": "nehru-jacket-olive",
+      "name": "Nehru Jacket Set — Heritage Olive",
+      "category": "kids",
+      "subcollection": "Ethnic",
+      "fabric": "Silk blend with mandarin collar",
+      "description": "A classic Nehru jacket set in refined olive, perfect for festive occasions. The mandarin collar and structured fit bring a regal touch to your little gentleman's wardrobe.",
+      "sizes": ["3-4Y", "4-5Y", "5-6Y", "6-7Y", "7-8Y"],
+      "colors": [
+        { "name": "Olive", "hex": "#6B8E23" },
+        { "name": "Cream", "hex": "#FFFDD0" }
+      ],
+      "images": [
+        "/images/products/nehru-jacket-olive.jpg",
+        "/images/products/boy-2.png"
+      ],
+      "featured": true,
+      "new": false,
+      "tags": ["boys", "ethnic", "nehru jacket"]
+    },
+    {
+      "id": "prod_012",
+      "slug": "silk-saree-heritage",
+      "name": "Silk Saree — Heritage Drape",
+      "category": "ladies",
+      "subcollection": "Ethnic",
+      "fabric": "Pure Kanjivaram silk with gold zari border",
+      "description": "A timeless Kanjivaram silk saree with rich gold zari border. Each piece is handwoven by master artisans, carrying generations of tradition.",
+      "sizes": ["Free Size"],
+      "colors": [
+        { "name": "Deep Maroon", "hex": "#6B1D2A" },
+        { "name": "Emerald", "hex": "#2D5A3D" },
+        { "name": "Royal Purple", "hex": "#4A2D6B" }
+      ],
+      "images": [
+        "/images/products/girls-3.png",
+        "/images/products/girls-4.png",
+        "/images/products/girls-1.png"
+      ],
+      "featured": true,
+      "new": true,
+      "tags": ["wedding", "festive", "editorial"]
+    },
+    {
+      "id": "prod_013",
+      "slug": "anarkali-suit-midnight",
+      "name": "Anarkali Suit — Midnight Garden",
+      "category": "ladies",
+      "subcollection": "Ethnic",
+      "fabric": "Georgette with thread embroidery",
+      "description": "Flowing anarkali suit featuring delicate midnight floral embroidery on premium georgette. Comes with matching dupatta and churidar.",
+      "sizes": ["XS", "S", "M", "L", "XL"],
+      "colors": [
+        { "name": "Midnight Blue", "hex": "#1A1B3A" },
+        { "name": "Dusty Rose", "hex": "#DCAE96" }
+      ],
+      "images": [
+        "/images/products/girls-2.png",
+        "/images/products/girls-1.png",
+        "/images/products/girls-4.png"
+      ],
+      "featured": true,
+      "new": false,
+      "tags": ["festive", "wedding"]
+    },
+    {
+      "id": "prod_014",
+      "slug": "linen-blazer-dress",
+      "name": "Linen Blazer Dress",
+      "category": "ladies",
+      "subcollection": "Western",
+      "fabric": "Belgian linen blend",
+      "description": "Sharp blazer-style dress in premium Belgian linen. Structured shoulders, cinched waist — effortless power dressing.",
+      "sizes": ["XS", "S", "M", "L"],
+      "colors": [
+        { "name": "Sand", "hex": "#C2B280" },
+        { "name": "Charcoal", "hex": "#36454F" }
+      ],
+      "images": [
+        "/images/products/girls-4.png",
+        "/images/products/girls-3.png",
+        "/images/products/girls-2.png"
+      ],
+      "featured": false,
+      "new": true,
+      "tags": ["workwear", "power"]
+    },
+    {
+      "id": "prod_015",
+      "slug": "tailored-pant-suit",
+      "name": "Tailored Pant Suit",
+      "category": "ladies",
+      "subcollection": "Formal",
+      "fabric": "Wool-blend suiting fabric",
+      "description": "Impeccably tailored two-piece suit with a relaxed fit blazer and high-waisted trousers. Boardroom confidence, redefined.",
+      "sizes": ["XS", "S", "M", "L", "XL"],
+      "colors": [
+        { "name": "Black", "hex": "#1A1A1A" },
+        { "name": "Dove Grey", "hex": "#8E8E8E" }
+      ],
+      "images": [
+        "/images/products/girls-1.png",
+        "/images/products/girls-2.png",
+        "/images/products/girls-3.png"
+      ],
+      "featured": true,
+      "new": false,
+      "tags": ["formal", "workwear"]
+    },
+    {
+      "id": "prod_016",
+      "slug": "cotton-midi-dress",
+      "name": "Cotton Midi Dress — Sunday Edit",
+      "category": "ladies",
+      "subcollection": "Casual",
+      "fabric": "Handloom cotton",
+      "description": "Relaxed midi dress in hand-woven cotton with subtle texture. The dress you reach for on unhurried weekends.",
+      "sizes": ["XS", "S", "M", "L", "XL"],
+      "colors": [
+        { "name": "Natural", "hex": "#E8DCC8" },
+        { "name": "Sage", "hex": "#8A9A7B" }
+      ],
+      "images": [
+        "/images/products/girls-3.png",
+        "/images/products/girls-4.png",
+        "/images/products/girls-2.png"
+      ],
+      "featured": false,
+      "new": true,
+      "tags": ["casual", "weekend"]
+    },
+    {
+      "id": "prod_017",
+      "slug": "sherwani-royal-collection",
+      "name": "Sherwani — Royal Collection",
+      "category": "gents",
+      "subcollection": "Ethnic",
+      "fabric": "Jacquard silk with hand-embroidered motifs",
+      "description": "Regal sherwani in lustrous jacquard silk, featuring hand-embroidered motifs. Paired with matching churidar and stole for a complete look.",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "colors": [
+        { "name": "Ivory Gold", "hex": "#D4C5A0" },
+        { "name": "Deep Navy", "hex": "#1B2A4A" }
+      ],
+      "images": [
+        "/images/products/boy-1.png",
+        "/images/products/boy-2.png"
+      ],
+      "featured": true,
+      "new": true,
+      "tags": ["wedding", "festive", "editorial"]
+    },
+    {
+      "id": "prod_018",
+      "slug": "nehru-jacket-heritage",
+      "name": "Nehru Jacket — Heritage Weave",
+      "category": "gents",
+      "subcollection": "Ethnic",
+      "fabric": "Handloom silk blend",
+      "description": "Classic Nehru jacket in handloom silk blend with a contemporary slim fit. Versatile enough for festive occasions and semi-formal events.",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "colors": [
+        { "name": "Champagne", "hex": "#D4C4A8" },
+        { "name": "Midnight", "hex": "#191970" }
+      ],
+      "images": [
+        "/images/products/boy-2.png",
+        "/images/products/boy-1.png"
+      ],
+      "featured": true,
+      "new": false,
+      "tags": ["festive", "semi-formal"]
+    },
+    {
+      "id": "prod_019",
+      "slug": "italian-wool-suit",
+      "name": "Italian Wool Suit",
+      "category": "gents",
+      "subcollection": "Formal",
+      "fabric": "Super 120s Italian wool",
+      "description": "Two-piece suit in Super 120s Italian wool. Single-breasted, notch lapel, half-canvassed construction for the perfect drape.",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "colors": [
+        { "name": "Charcoal", "hex": "#36454F" },
+        { "name": "Navy", "hex": "#1B2A4A" }
+      ],
+      "images": [
+        "/images/products/boy-1.png",
+        "/images/products/boy-2.png"
+      ],
+      "featured": false,
+      "new": true,
+      "tags": ["formal", "business"]
+    },
+    {
+      "id": "prod_020",
+      "slug": "linen-shirt-coastal",
+      "name": "Linen Shirt — Coastal Edit",
+      "category": "gents",
+      "subcollection": "Casual",
+      "fabric": "Pure French linen",
+      "description": "Relaxed-fit shirt in pure French linen. Designed to look better with every wash — the shirt that ages like fine wine.",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "colors": [
+        { "name": "White", "hex": "#F5F0E8" },
+        { "name": "Olive", "hex": "#6B7B3A" },
+        { "name": "Sky", "hex": "#87CEEB" }
+      ],
+      "images": [
+        "/images/products/boy-2.png",
+        "/images/products/boy-1.png"
+      ],
+      "featured": true,
+      "new": false,
+      "tags": ["casual", "weekend"]
+    },
+    {
+      "id": "prod_021",
+      "slug": "premium-polo-tee",
+      "name": "Premium Polo Tee",
+      "category": "gents",
+      "subcollection": "Western",
+      "fabric": "Pima cotton piqué",
+      "description": "Elevated polo in Pima cotton piqué with a refined fit. The everyday essential, elevated.",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "colors": [
+        { "name": "Black", "hex": "#1A1A1A" },
+        { "name": "White", "hex": "#F5F0E8" },
+        { "name": "Forest", "hex": "#2D5A3D" }
+      ],
+      "images": [
+        "/images/products/boy-1.png",
+        "/images/products/boy-2.png"
+      ],
+      "featured": false,
+      "new": true,
+      "tags": ["casual", "everyday"]
+    }
+  ],
+  "lookbook": [
+    {
+      "id": "look_001",
+      "title": "Festive Radiance",
+      "season": "Autumn/Winter 2025",
+      "description": "A celebration of heritage craftsmanship — rich silks, intricate embroidery, and timeless silhouettes for the festive season.",
+      "images": [
+        "/images/products/girls-3.png",
+        "/images/products/girls-2.png",
+        "/images/products/girls-1.png"
+      ],
+      "productSlugs": ["silk-saree-heritage", "anarkali-suit-midnight", "floral-frock-peach"]
+    },
+    {
+      "id": "look_002",
+      "title": "The Modern Gentleman",
+      "season": "Spring/Summer 2026",
+      "description": "Refined ease meets sartorial precision. Linen, wool, and cotton in their purest forms — for the man who understands that less is more.",
+      "images": [
+        "/images/products/boy-1.png",
+        "/images/products/boy-2.png",
+        "/images/products/nehru-jacket-olive.jpg"
+      ],
+      "productSlugs": ["sherwani-royal-collection", "italian-wool-suit", "linen-shirt-coastal"]
+    },
+    {
+      "id": "look_003",
+      "title": "Little Celebrations",
+      "season": "All Season",
+      "description": "Because every day is a celebration when you're young. Playful patterns, premium fabrics, and tiny details that make a big impression.",
+      "images": [
+        "/images/products/butterfly-frock-blue.jpg",
+        "/images/products/rosette-frock-teal.jpg",
+        "/images/products/boys-bomber-jacket-set.jpg"
+      ],
+      "productSlugs": ["rosette-frock-teal", "butterfly-frock-blue", "boys-bomber-jacket-set"]
+    }
+  ],
+  "stores": [
+    {
+      "id": "store_001",
+      "name": "SAI MANASA KIDS",
+      "address": "D.NO-3/717, Nagari Street",
+      "city": "Srikalahasti",
+      "state": "Andhra Pradesh",
+      "pincode": "517644",
+      "phone": "+91 8333019526, +91 8008609435",
+      "hours": {
+        "weekdays": "9:00 AM – 9:00 PM",
+        "weekends": "9:00 AM – 9:30 PM"
+      },
+      "mapEmbedUrl": "https://maps.app.goo.gl/kUfMq6m4DiJcvSaV6"
+    }
+  ]
+}
